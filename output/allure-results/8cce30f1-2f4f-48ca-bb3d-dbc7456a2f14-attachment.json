@@ -1,0 +1,14 @@
+{
+    "Date": "Wed, 24 Jun 2026 09:35:08 GMT",
+    "Server": "Apache/2.4.52 (Ubuntu)",
+    "Cache-Control": "max-age=120, public",
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Expose-Headers": "Content-Disposition",
+    "Upgrade": "h2",
+    "Connection": "Upgrade, close",
+    "ETag": "\"cc3996ffe20b503dcf0f0ad98d629cf6-gzip\"",
+    "Vary": "Accept-Encoding",
+    "Content-Encoding": "gzip",
+    "Content-Length": "751",
+    "Content-Type": "application/json"
+}

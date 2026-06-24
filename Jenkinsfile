@@ -14,4 +14,10 @@ pipeline {
             }
         }
     }
+
+    post{
+        success{
+            echo "le test a été bien lancer"
+        }
+    }
 }
