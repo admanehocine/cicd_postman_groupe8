@@ -1,10 +1,12 @@
 pipeline {
-    agent any
+    agent {
+        docker 'postman/newman:latest'
+    }
 
     stages {
-        stage('Hello') {
+        stage('lancer le test') {
             steps {
-                echo 'Hello World'
+                sh 'newman run collection.json'
             }
         }
     }
