@@ -1,7 +1,10 @@
 pipeline {
     agent {
-        docker 'postman/newman:latest'
-        args '-u=root --entrypoint='
+        docker
+        { 
+            image 'postman/newman:latest'
+            args '-u=root --entrypoint='
+        }  
     }
 
     stages {
